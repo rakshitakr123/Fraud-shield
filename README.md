@@ -1,3 +1,4 @@
+🚀 **Live Demo:** [Click here to try FraudShield AI](https://hackton2-vwo7.vercel.app)
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
